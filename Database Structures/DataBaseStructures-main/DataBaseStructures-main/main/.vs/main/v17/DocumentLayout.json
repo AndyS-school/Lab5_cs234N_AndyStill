@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\School\\Database Structures\\DataBaseStructures-main\\DataBaseStructures-main\\main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA92DC67-1690-42AB-A8D1-7BA31D12BEDE}|main\\main.csproj|c:\\school\\database structures\\databasestructures-main\\databasestructures-main\\main\\main\\arrayint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA92DC67-1690-42AB-A8D1-7BA31D12BEDE}|main\\main.csproj|solutionrelative:main\\arrayint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA92DC67-1690-42AB-A8D1-7BA31D12BEDE}|main\\main.csproj|c:\\school\\database structures\\databasestructures-main\\databasestructures-main\\main\\main\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA92DC67-1690-42AB-A8D1-7BA31D12BEDE}|main\\main.csproj|solutionrelative:main\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cs",
+              "DocumentMoniker": "C:\\School\\Database Structures\\DataBaseStructures-main\\DataBaseStructures-main\\main\\main\\main.cs",
+              "RelativeDocumentMoniker": "main\\main.cs",
+              "ToolTip": "C:\\School\\Database Structures\\DataBaseStructures-main\\DataBaseStructures-main\\main\\main\\main.cs",
+              "RelativeToolTip": "main\\main.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T22:28:50.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArrayInt.cs",
+              "DocumentMoniker": "C:\\School\\Database Structures\\DataBaseStructures-main\\DataBaseStructures-main\\main\\main\\ArrayInt.cs",
+              "RelativeDocumentMoniker": "main\\ArrayInt.cs",
+              "ToolTip": "C:\\School\\Database Structures\\DataBaseStructures-main\\DataBaseStructures-main\\main\\main\\ArrayInt.cs",
+              "RelativeToolTip": "main\\ArrayInt.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwF4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T22:28:50.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

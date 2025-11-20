@@ -1,0 +1,28 @@
+D:\Schoolin\#CSDataBaseStructures\main\main\bin\Debug\netcoreapp6.0\main.exe
+D:\Schoolin\#CSDataBaseStructures\main\main\bin\Debug\netcoreapp6.0\main.deps.json
+D:\Schoolin\#CSDataBaseStructures\main\main\bin\Debug\netcoreapp6.0\main.runtimeconfig.json
+D:\Schoolin\#CSDataBaseStructures\main\main\bin\Debug\netcoreapp6.0\main.dll
+D:\Schoolin\#CSDataBaseStructures\main\main\bin\Debug\netcoreapp6.0\main.pdb
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.GeneratedMSBuildEditorConfig.editorconfig
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.AssemblyInfoInputs.cache
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.AssemblyInfo.cs
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.csproj.CoreCompileInputs.cache
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.dll
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\refint\main.dll
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.pdb
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\main.genruntimeconfig.cache
+D:\Schoolin\#CSDataBaseStructures\main\main\obj\Debug\netcoreapp6.0\ref\main.dll
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\bin\Debug\netcoreapp6.0\main.exe
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\bin\Debug\netcoreapp6.0\main.deps.json
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\bin\Debug\netcoreapp6.0\main.runtimeconfig.json
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\bin\Debug\netcoreapp6.0\main.dll
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\bin\Debug\netcoreapp6.0\main.pdb
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.GeneratedMSBuildEditorConfig.editorconfig
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.AssemblyInfoInputs.cache
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.AssemblyInfo.cs
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.csproj.CoreCompileInputs.cache
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.dll
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\refint\main.dll
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.pdb
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\main.genruntimeconfig.cache
+C:\School\Database Structures\DataBaseStructures-main\DataBaseStructures-main\main\main\obj\Debug\netcoreapp6.0\ref\main.dll
